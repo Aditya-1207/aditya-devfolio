@@ -209,7 +209,7 @@ export default function About() {
               </Heading>
               <Column fillWidth gap="l" marginBottom="40">
                 {about.work.experiences.map((experience, index) => (
-                  <Column key={`${experience.company}-${experience.role}-${index}`} fillWidth>
+                  <Column key={`${experience.company}-${experience.roles}-${index}`} fillWidth>
                     <Row fillWidth horizontal="between" vertical="end" marginBottom="4">
                       <Text id={experience.company} variant="heading-strong-l">
                         {experience.company}
@@ -218,22 +218,26 @@ export default function About() {
                         {experience.timeframe}
                       </Text>
                     </Row>
-                    <Text variant="body-default-s" onBackground="brand-weak" marginBottom="m">
-                      {experience.role}
-                    </Text>
-                    <Column as="ul" gap="16">
-                      {experience.achievements.map(
-                        (achievement: React.ReactNode, index: number) => (
-                          <Text
-                            as="li"
-                            variant="body-default-m"
-                            key={`${experience.company}-${index}`}
-                          >
-                            {achievement}
-                          </Text>
-                        ),
-                      )}
-                    </Column>
+                    {experience.roles && experience.roles.map((role, roleIndex) => (
+                      <Column key={roleIndex} fillWidth marginBottom="m">
+                        <Text variant="body-default-s" onBackground="brand-weak" marginBottom="m">
+                          {role.title}
+                        </Text>
+                        <Column as="ul" gap="16">
+                          {role.achievements && role.achievements.map(
+                            (achievement: React.ReactNode, achIndex: number) => (
+                              <Text
+                                as="li"
+                                variant="body-default-m"
+                                key={`${experience.company}-${achIndex}`}
+                              >
+                                {achievement}
+                              </Text>
+                            ),
+                          )}
+                        </Column>
+                      </Column>
+                    ))}
                     {experience.images && experience.images.length > 0 && (
                       <Row fillWidth paddingTop="m" paddingLeft="40" gap="12" wrap>
                         {experience.images.map((image, index) => (

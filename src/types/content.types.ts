@@ -148,10 +148,15 @@ export interface About extends BasePageConfig {
       company: string;
       /** Timeframe of employment */
       timeframe: string;
-      /** Role or job title */
-      role: string;
-      /** Achievements at the company */
-      achievements: React.ReactNode[];
+      /** Role or job title */      
+      //roles: string[]; 
+       //Aditya:Customized to support achievements list-
+      roles?: Array<{
+        // Job title
+        title: string;
+        /** Achievements at the company */
+        achievements: React.ReactNode[];
+      }>;      
       /** Images related to the experience */
       images?: Array<{
         /** Image source path */

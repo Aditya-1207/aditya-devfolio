@@ -1,19 +1,20 @@
 import { About, Blog, Gallery, Home, Newsletter, Person, Social, Work } from "@/types";
 import { Line, Row, Text } from "@once-ui-system/core";
+import { FALSE } from "sass";
 
 const person: Person = {
-  firstName: "Selene",
-  lastName: "Yu",
-  name: `Selene Yu`,
-  role: "Design Engineer",
+  firstName: "Aditya",
+  lastName: "Kulkarni",
+  name: `Aditya Kulkarni`,
+  role: "Software Developer",
   avatar: "/images/avatar.jpg",
-  email: "example@gmail.com",
-  location: "Asia/Jakarta", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
-  languages: ["English", "Bahasa"], // optional: Leave the array empty if you don't want to display languages
+  email: "kulkarni.aditya12@gmail.com",
+  location: "Asia/Kolkata", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
+  languages: ["English", "Marathi", "Hindi"], // optional: Leave the array empty if you don't want to display languages
 };
 
 const newsletter: Newsletter = {
-  display: true,
+  display: false,
   title: <>Subscribe to {person.firstName}'s Newsletter</>,
   description: <>My weekly newsletter about creativity and engineering</>,
 };
@@ -25,25 +26,13 @@ const social: Social = [
   {
     name: "GitHub",
     icon: "github",
-    link: "https://github.com/once-ui-system",
+    link: "https://github.com/Aditya-1207",
     essential: true,
   },
   {
     name: "LinkedIn",
     icon: "linkedin",
-    link: "https://www.linkedin.com/company/once-ui/",
-    essential: true,
-  },
-  {
-    name: "Instagram",
-    icon: "instagram",
-    link: "https://www.instagram.com/once_ui/",
-    essential: false,
-  },
-  {
-    name: "Threads",
-    icon: "threads",
-    link: "https://www.threads.com/@once_ui",
+    link: "https://www.linkedin.com/in/aditya-kulkarni-52b62a9b/",
     essential: true,
   },
   {
@@ -60,9 +49,9 @@ const home: Home = {
   label: "Home",
   title: `${person.name}'s Portfolio`,
   description: `Portfolio website showcasing my work as a ${person.role}`,
-  headline: <>Building bridges between design and code</>,
+  headline: <>Backend Developer evolving into Full Stack Engineer</>,
   featured: {
-    display: true,
+    display: false,
     title: (
       <Row gap="12" vertical="center">
         <strong className="ml-4">Once UI</strong>{" "}
@@ -76,8 +65,9 @@ const home: Home = {
   },
   subline: (
     <>
-    I'm Selene, a design engineer at <Text as="span" size="xl" weight="strong">ONCE UI</Text>, where I craft intuitive <br /> user experiences. After hours, I build my own projects.
-</>
+      Building with depth, not just speed - Java - JavaScript - Node.js - React
+      <br />
+    </>
   ),
 };
 
@@ -102,53 +92,99 @@ const about: About = {
     title: "Introduction",
     description: (
       <>
-        Selene is a Jakarta-based design engineer with a passion for transforming complex challenges
-        into simple, elegant design solutions. Her work spans digital interfaces, interactive
-        experiences, and the convergence of design and technology.
+        I am a Pune-based software developer with 10 years of experience in Java and enterprise systems.<br />
+I Work on Backend & DevOps development on the 3DEXPERIENCE PLM platform.<br />
+Currently upskilling in JavaScript, Node.js, React, and Elasticsearch.
       </>
     ),
   },
   work: {
     display: true, // set to false to hide this section
-    title: "Work Experience",
+    title: "Work Experience",    
     experiences: [
       {
-        company: "FLY",
-        timeframe: "2022 - Present",
-        role: "Senior Design Engineer",
-        achievements: [
-          <>
-            Redesigned the UI/UX for the FLY platform, resulting in a 20% increase in user
-            engagement and 30% faster load times.
-          </>,
-          <>
-            Spearheaded the integration of AI tools into design workflows, enabling designers to
-            iterate 50% faster.
-          </>,
-        ],
-        images: [
-          // optional: leave the array empty if you don't want to display images
+        company: "Addnode India",
+        timeframe: "Nov 2021 - Present",        
+        roles: [
           {
-            src: "/images/projects/project-01/cover-01.jpg",
-            alt: "Once UI Project",
-            width: 16,
-            height: 9,
-          },
+            title: "Lead Developer (Nov 2021 - Present)",
+            achievements: [
+              <>
+                Acted as Lead Develoepr for 3DExperience upgrade project 2018x to 2024x,
+                Worked on Fit Gap Analysis, TIF and TVC upgrade-installations
+              </>,
+              <>
+                Designed and maintained Azure DevOps pipelines for reliable and automated delivery
+              </>,
+              <>
+                Contributed to backend development for 3DEXPERIENCE Widgets using JavaScript/Node.js, supporting widget business logic and data retrieval flows.
+              </>,
+              <>
+                Designed and developed the PDF generation, integrations to downstream apps like SAP, PIM using Technia Integration Framework (TIF)
+              </>,
+              <>
+                Worked on configuration and development of 3DEXPERIENCE 2018x, 2024x License to Cure platform with Agile methodology
+              </>,
+              <>
+                End to end development of business reports using TVC Report generator
+              </>,
+              <>
+                Performed code reviews, refactoring, and performance improvements
+              </>,
+              <>
+                Onboarded new developers, conducted technical walkthroughs
+              </>,
+              <>
+                Designed and developed REST-based HTTP APIs for third-party supplier integrations, reducing system dependency and cutting license costs.
+              </>,
+              <>
+                Tools and Technologies: 3DEXPERIENCE v2018x-v2024x, Azure DevOps, Java, TCL, MQL, Git, Jenkins, Gradle, JIRA, Bitbucket, TIF and TVC.
+              </>,
+            ],
+          },         
         ],
+        images: [],
       },
       {
-        company: "Creativ3",
-        timeframe: "2018 - 2022",
-        role: "Lead Designer",
-        achievements: [
-          <>
-            Developed a design system that unified the brand across multiple platforms, improving
-            design consistency by 40%.
-          </>,
-          <>
-            Led a cross-functional team to launch a new product line, contributing to a 15% increase
-            in overall company revenue.
-          </>,
+        company: "Infosys Technologies",
+        timeframe: "2015 - 2022",
+        roles: [
+          {
+            title: "Operations Lead for Spec Reader Application (Feb 2020 - Nov 2021)",
+            achievements: [
+              <>
+                Led a team of 5 members and was responsible for end-to-end delivery of Spec Reader Application
+              </>,
+              <>
+                Managed data movement using RClone from on-prem (Linux) servers to Azure cloud and then to the ElasticSearch cluster
+              </>,
+              <>
+                Drove technical troubleshooting meetings, and collaborating with stakeholders to resolve issues and ensure smooth operations.
+              </>,
+            ],
+          },
+          {
+            title: "3DEXPERIENCE Support Engineer (Feb 2017 - Jan 2020)",
+            achievements: [
+              <>
+                Worked on the development and configuration of 3DEXPERIENCE R2018x Consumer Packaged Goods Platform
+              </>,
+              <>
+                Involved in bug fixing, enhancements and business-run activities- technical design specification development, build preparation and deployment activities.
+              </>,
+            ],
+          },
+          {
+            title: "Should Costing Engineer (Dec 2015 - Jan 2017)",
+            achievements: [
+              <>
+                Analyzed the part design, and material in CATIA V5R10 and optimized manufacturing parameters to estimate the approximate standard time and cost
+              </>,
+              <>
+                Involved in bug fixing, enhancements and business-run activities- technical design specification development, build preparation and deployment activities.
+              </>,
+            ],
+          },
         ],
         images: [],
       },
@@ -159,12 +195,18 @@ const about: About = {
     title: "Studies",
     institutions: [
       {
-        name: "University of Jakarta",
-        description: <>Studied software engineering.</>,
+        name: "Walchand College of Engineering, Sangli",
+        description: (
+          <>
+            Studied post graduation in Mechanical Engineering specializing in Production engineering.
+            <br />
+            Published master thesis on "Optimization of process parameters on Resistance Seam Welding".
+          </>
+        ),
       },
       {
-        name: "Build the Future",
-        description: <>Studied online marketing and personal branding.</>,
+        name: "Vishwakarma Institute of Technology, Pune",
+        description: <>Studied Bachelor's degree in Production Engineering.</>,
       },
     ],
   },
@@ -173,59 +215,82 @@ const about: About = {
     title: "Technical skills",
     skills: [
       {
-        title: "Figma",
+        title: "3DExperience PLM Platform",
         description: (
-          <>Able to prototype in Figma with Once UI with unnatural speed.</>
+          <>Experienced in Customization, Development, Deployment, Upgrade and Run activities</>
         ),
         tags: [
           {
-            name: "Figma",
-            icon: "figma",
+            name: "3DExperience",            
+            icon: "3dexperience",
+          },
+          {
+            name: "Java",            
+            icon: "3dexperience",
+          },
+          {
+            name: "TCL",            
+            icon: "3dexperience",
+          },
+           {
+            name: "MQL",            
+            icon: "3dexperience",
           },
         ],
         // optional: leave the array empty if you don't want to display images
         images: [
-          {
-            src: "/images/projects/project-01/cover-02.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-          {
-            src: "/images/projects/project-01/cover-03.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
+          
         ],
       },
       {
-        title: "Next.js",
+        title: "Java EE",
         description: (
-          <>Building next gen apps with Next.js + Once UI + Supabase.</>
+          <>Building backend code bases on Java EE and allied technologies</>
         ),
         tags: [
           {
-            name: "JavaScript",
-            icon: "javascript",
-          },
+            name: "Java 17",
+            icon: "java",
+          }
+        ],
+        // optional: leave the array empty if you don't want to display images
+        images: [         
+        ],
+      },
+	{
+        title: "Azure Pipelines",
+        description: (
+          <>Building automated pipelines for CI/CD</>
+        ),
+        tags: [
           {
-            name: "Next.js",
-            icon: "nextjs",
-          },
+            name: "MS Azure",
+            icon: "azure",
+          }
+        ],
+      },
+      {
+        title: "ElasticSearch",
+        description: (
+          <>Studied the EKL stack for Observability techniques for 3DEXpereince Production platform</>
+        ),
+        tags: [
           {
-            name: "Supabase",
-            icon: "supabase",
+            name: "ElasticSearch",
+            icon: "elasticSearch",
           },
+           {
+            name: "Kibana",
+            icon: "kibana",
+          },
+           {
+            name: "Elastic Cloud",
+            icon: "elasticSearch",
+          }
         ],
         // optional: leave the array empty if you don't want to display images
         images: [
-          {
-            src: "/images/projects/project-01/cover-04.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
+         
         ],
       },
     ],
@@ -235,7 +300,7 @@ const about: About = {
 const blog: Blog = {
   path: "/blog",
   label: "Blog",
-  title: "Writing about design and tech...",
+  title: "Writing about my experiences with technology and life beyond code...",
   description: `Read what ${person.name} has been up to recently`,
   // Create new blog posts by adding a new .mdx file to app/blog/posts
   // All posts will be listed on the /blog route
@@ -258,46 +323,7 @@ const gallery: Gallery = {
   // Images by https://lorant.one
   // These are placeholder images, replace with your own
   images: [
-    {
-      src: "/images/gallery/horizontal-1.jpg",
-      alt: "image",
-      orientation: "horizontal",
-    },
-    {
-      src: "/images/gallery/vertical-4.jpg",
-      alt: "image",
-      orientation: "vertical",
-    },
-    {
-      src: "/images/gallery/horizontal-3.jpg",
-      alt: "image",
-      orientation: "horizontal",
-    },
-    {
-      src: "/images/gallery/vertical-1.jpg",
-      alt: "image",
-      orientation: "vertical",
-    },
-    {
-      src: "/images/gallery/vertical-2.jpg",
-      alt: "image",
-      orientation: "vertical",
-    },
-    {
-      src: "/images/gallery/horizontal-2.jpg",
-      alt: "image",
-      orientation: "horizontal",
-    },
-    {
-      src: "/images/gallery/horizontal-4.jpg",
-      alt: "image",
-      orientation: "horizontal",
-    },
-    {
-      src: "/images/gallery/vertical-3.jpg",
-      alt: "image",
-      orientation: "vertical",
-    },
+
   ],
 };
 
